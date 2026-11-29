@@ -1825,7 +1825,7 @@ rtmp://f13h.mine.nu/sat/tv701
 #EXTVLCOPT:avcodec-hw=any
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
-https://cdn.qd.je/163189.php?id=lhdy
+https://8.fast.hidns.vip/163189/lhdy
 ###http://qingyi.7766.org:7003/0.ts
 
 #EXTINF:-1 tvg-id="AstroFirst" group-title="PPV" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png",826 Astro First (PPV)
