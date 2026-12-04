@@ -1194,9 +1194,9 @@ http://4kgood.org:80/live/moussa2024_692087/i4qwNfPg/1163684.m3u8
 #EXTVLCOPT:avcodec-hw=any
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
-https://caonima.898757.xyz/l/q6lm-x2ktue5_nD7dKn0meftPcbvr97hQ4GQB7YzocKcXbPRQPriK2Yo3V9EWXqv/index.m3u8
+####https://caonima.898757.xyz/l/q6lm-x2ktue5_nD7dKn0meftPcbvr97hQ4GQB7YzocKcXbPRQPriK2Yo3V9EWXqv/index.m3u8
 ####http://4kgood.org:80/live/moussa2024_692087/i4qwNfPg/1163685.m3u8
-####http://4kgood.org:80/live/02928783542314069898/e7ur9j3aha/1163684.m3u8
+http://4kgood.org:80/live/02928783542314069898/e7ur9j3aha/1163684.m3u8
 
 #EXTINF:-1 tvg-id="astro536" group-title="Sports" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png",811 Astro Premier League Feed 4
 #KODIPROP:inputstream.adaptive.license_type=clearkey
