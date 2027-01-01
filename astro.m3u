@@ -651,21 +651,27 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/2406/default_primary.mpd
 #EXTVLCOPT:http-continuous=true
 ###http://tv.cloudcdn.me/live.ts?channelId=132161&uid=10223&deviceMac=00:1A:79:07:07:43
 ###https://caonima.898757.xyz/l/GatWiVUwjl1sI7ptoUFe90o5yrVRcIvLXj9UaYDGQqOgsCCHZWEijctSYK6j1Tkl/video/index.m3u8
-https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/103/103.mpd
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnjl6miUTk4Op-1ICovtRj1U
 
 #EXTINF:-1 tvg-id="405" group-title="Movies" tvg-logo="http://linear-poster.astro.com.my/prod/logo/Cinemax_v1.png",418 Cinemax
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f48caba466394e93b50780f21798787a:9a074a10db4342e7937076b3e52f6029
 #EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/107/107.mpd
+#EXTVLCOPT:network-caching=10000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=yadif
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnhqqMpmYPFWbRhQtJe7Wp6M
 
 #EXTINF:-1 tvg-id="403" group-title="Movies" tvg-logo="http://linear-poster.astro.com.my/prod/logo/HBO_Family.png",419 HBO Family
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=07b138f30ad3441ca5a2f476e550af25:826ee4deef4b45cfafd5f79a591b15c6
 #EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/106/106.mpd
+#EXTVLCOPT:network-caching=10000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=yadif
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnhsDDLoK-u_CBVwGp6kuYFg
 
 #EXTINF:-1 tvg-id="402" group-title="Movies" tvg-logo="http://linear-poster.astro.com.my/prod/logo/HBO_Hits.png",420 HBO Hits
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
@@ -676,7 +682,7 @@ https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/106/106.mpd
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 ###http://tv.cloudcdn.me/live.ts?channelId=132160&uid=10223&deviceMac=00:1A:79:07:07:43
-https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/105/105.mpd
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnpc-1t4LEeLQyxZHCIGw1Rg
 
 #EXTINF:-1 tvg-id="HBOSignature.sg" group-title="Movies" tvg-logo="https://poster.starhubgo.com/Linear_channels2/603_1920x1080_HTV.png?w=272",421 HBO Signature
 #EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
@@ -687,7 +693,7 @@ https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/105/105.mpd
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 ###http://tv.cloudcdn.me/live.ts?channelId=93744&uid=10223&deviceMac=00:1A:79:07:07:43
-https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/104/104.mpd
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnpGOBCsRf05KwaGURH4ypWY
 
 #EXTINF:-1 tvg-id="CinemaWorldHD" group-title="Movies" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/07/Cinema_World.png",422 CinemaWorld
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
